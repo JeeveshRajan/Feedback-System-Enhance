@@ -1,12 +1,14 @@
 import React from "react";
-import FeedbackForm from "./components/FeedbackForm";
+import { Routes, Route } from "react-router-dom";
+import FormPage from "./pages/FormPage";
+import SummaryPage from "./pages/SummaryPage";
 
 const App: React.FC = () => {
   return (
-    <div>
-      <h1>Customer Feedback System</h1>
-      <FeedbackForm />
-    </div>
+    <Routes>
+      <Route path="/" element={<FormPage />} />
+      <Route path="/summary" element={<SummaryPage />} />
+    </Routes>
   );
 };
 
